@@ -1,0 +1,15 @@
+name = "vigo-arena"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[[durable_objects.bindings]]
+name = "LOBBY_DO"
+class_name = "LobbyMatcherDO"
+
+[[durable_objects.bindings]]
+name = "ROOM_DO"
+class_name = "MatchRoomDO"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["LobbyMatcherDO", "MatchRoomDO"]
